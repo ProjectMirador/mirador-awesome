@@ -5,36 +5,38 @@ An awesome list for Mirador's projects and plugins.
 
 ## Plugins
 
-Creating your own plugin? Label it with ["mirador-plugins"](https://github.com/search?q=topic%3Amirador-plugins&type=Repositories). `M3` between brackets indicates support for Mirador 3, where known. 
+Creating your own plugin? Label it with ["mirador-plugins"](https://github.com/search?q=topic%3Amirador-plugins&type=Repositories). `M2`, `M3` and `M4` refer to support for the respective version of Mirador, where known. 
 
-- Tetras Libre
-    - [Mirador Annotation Editor (MAE)](https://github.com/TETRAS-IIIF/mirador-annotation-editor) : (M4)
-    - [Mirador Annotation Editor Video (MAEV)](https://github.com/TETRAS-IIIF/mirador-annotation-editor-video) : (https://github.com/TETRAS-IIIF/mirador-video)
 - Project Mirador:
-    - [Annotations Plugin](https://github.com/ProjectMirador/mirador-annotations) (M3)
-    - [Annotot Endpoint Plugin](https://github.com/ProjectMirador/mirador-annotot-endpoint-plugin)  (M3)
-    - [Download Plugin](https://github.com/ProjectMirador/mirador-dl-plugin) (M3)
-    - [Image Tools](https://github.com/ProjectMirador/mirador-image-tools) (M3)
-    - [Share Plugin](https://github.com/ProjectMirador/mirador-share-plugin) (M3)
+    - [Annotations Plugin](https://github.com/ProjectMirador/mirador-annotations) (M3) - IIIF annotations editor. See also Tetras Libre below for M4 alternatives.
+    - [Annotot Endpoint Plugin](https://github.com/ProjectMirador/mirador-annotot-endpoint-plugin) (M3)
+    - [Download Plugin](https://github.com/ProjectMirador/mirador-dl-plugin) (M4)
+    - [Image Tools](https://github.com/ProjectMirador/mirador-image-tools) (M4)
+    - [Share Plugin](https://github.com/ProjectMirador/mirador-share-plugin) (M4)
     - [See also the plugin demos](https://github.com/ProjectMirador/mirador-plugin-demos) (M3)
-- Bavarian State Library
-    - [Mirador 2 plugins](https://github.com/dbmdz/mirador-plugins) - A repository of Mirador plugins, including
-        - CanvasLink: Lets you get a link to currently shown canvas
-        - ImageCropper: Adds an overlay to the canvas for retrieving the image url for the selected area
-        - PhysicalRuler: Adds a ruler with metric or imperial units
-        - ShareButtons
-        - ViewFromUrl: Lets you update the URL to reflect the current view type, manifest and canvas
-    - Mirador 3 Plugins:
-        - [CanvasLink](https://github.com/dbmdz/mirador-canvaslink)
-        - [CanvasNavigation](https://github.com/dbmdz/mirador-canvasnavigation)
-        - [DownloadDialog](https://github.com/dbmdz/mirador-downloaddialog)
-        - [ImageCropper](https://github.com/dbmdz/mirador-imagecropper)
-        - [KeyboardShortcuts](https://github.com/dbmdz/mirador-keyboardshortcuts)
-        - [TextOverlay](https://github.com/dbmdz/mirador-textoverlay)
+- DMZ, Bavarian State Library (M4)
+    - [CanvasLink](https://github.com/dbmdz/mirador-canvaslink)
+    - [CanvasNavigation](https://github.com/dbmdz/mirador-canvasnavigation)
+    - [DownloadDialog](https://github.com/dbmdz/mirador-downloaddialog)
+    - [ImageCropper](https://github.com/dbmdz/mirador-imagecropper)
+    - [KeyboardShortcuts](https://github.com/dbmdz/mirador-keyboardshortcuts)
+    - [TextOverlay](https://github.com/dbmdz/mirador-textoverlay)
+    - [M2 plugins, including PhysicalRuler and ViewFromUrl, have been archived](https://github.com/dbmdz/mirador-plugins)
+- Satoru Nakamura
+    - [Rotation](https://github.com/nakamura196/mirador-rotation-plugin) (M4) - Enables the rotation of images at any angle.
+    - [PhysicalRuler](https://github.com/nakamura196/mirador-physical-ruler) (M4) - Physical dimensions ruler overlay using IIIF physdim service.
+- [Tetras Libre](https://github.com/orgs/TETRAS-IIIF)
+    - [Mirador Annotation Editor (MAE)](https://github.com/TETRAS-IIIF/mirador-annotation-editor) (M4) - IIIF annotation editor.
+    - [Mirador Annotation Editor Video (MAEV)](https://github.com/TETRAS-IIIF/mirador-annotation-editor-video) - Editor of IIIF annotations on video resources using [Mirador Video](https://github.com/TETRAS-IIIF/mirador-video).
+    - [MLTools](https://github.com/TETRAS-IIIF/mirador-mltools-plugin) (M4) - Lightweight set of tools for the manifest list.
 - [Annotation Tooltip](https://github.com/2SC1815J/mirador-annotation-tooltip-plugin) (M3)
-- [LDN Plugin](https://github.com/jeffreycwitt/mirador-ldn-plugin) (M2) - An experimental plugin for incorporating supplemental IIIF content into Mirador via Linked Data Notifications.
-- [Jump-to-page](https://github.com/sul-dlss/mirador-jump-to-page) (M2) - A Mirador plugin that allows users to select a page from a dropdown.
-- [Metadata Tab plugin](https://github.com/Daniel-KM/Mirador-plugin-MetadataTab) (M2) - developed for Omeka S. 
+- [Archiox](https://github.com/bodleian/archiox-mirador-plugin) (M3) - Experimental plugin developed for the Bodleian Library to display depth information captured with Lucida or Selene scanners from FactumARTE.
+- [AudioDSP](https://github.com/DigitLib/mirador-audiodsp) (M3, M4) - Audio plugin (still in development)
+- [XY Viewer](https://github.com/CRC-Centre-Recherche-Conservation/mirador-xyviewer) (M4) - Plugin for visualizing physicochemical analysis data.
+- M2 only
+    - [LDN Plugin](https://github.com/jeffreycwitt/mirador-ldn-plugin) (M2) - An experimental plugin for incorporating supplemental IIIF content into Mirador via Linked Data Notifications.
+    - [Metadata Tab plugin](https://github.com/Daniel-KM/Mirador-plugin-MetadataTab) (M2) - developed for Omeka S. 
+    - [Jump-to-page](https://github.com/sul-dlss/mirador-jump-to-page) (M2) - A Mirador plugin that allows users to select a page from a dropdown.
 
 ### Archived
 - From UCLA Library (all archived): 
